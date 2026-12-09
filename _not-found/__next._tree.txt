@@ -1,3 +1,3 @@
-:HL["/andre-alves/_next/static/chunks/3v7-d0ccbyn8r.css","style"]
+:HL["/andre-alves/_next/static/chunks/3tb3rx8sfy4-q.css","style"]
 :HL["/andre-alves/_next/static/chunks/0epk0v-ktw8_n.css","style"]
-0:{"tree":{"name":"","param":null,"prefetchHints":4112,"slots":{"children":{"name":"/_not-found","param":null,"prefetchHints":4160,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}},"staleTime":300,"buildId":"P6boQng6M8UGJl4_mXMhU"}
+0:{"tree":{"name":"","param":null,"prefetchHints":4112,"slots":{"children":{"name":"/_not-found","param":null,"prefetchHints":4160,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}},"staleTime":300,"buildId":"VdFRdYS9i3bHyFJKPegVz"}
